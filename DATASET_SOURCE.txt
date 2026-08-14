@@ -1,0 +1,3 @@
+Dataset: Unemployment in India
+Kaggle slug: gokulrajkmv/unemployment-in-india
+The notebook downloads the dataset automatically with kagglehub.
